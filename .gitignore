@@ -1,0 +1,26 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# node
+node_modules/
+.next/
+frontend/next-env.d.ts
+
+# runtime data (rebuild with scripts/fetch_sources.py + scripts/ingest.py)
+# NAS transcripts are downloaded for local, non-commercial research use and are not redistributed.
+backend/data/raw/
+backend/data/chroma/
+backend/data/models/
+backend/data/app.db*
+backend/data/processed/
+
+# evaluation run artefacts (reports are kept)
+evaluation/results/
